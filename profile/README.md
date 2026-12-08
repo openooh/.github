@@ -14,7 +14,7 @@ These standards aim to ease collaboration, both within the context of a single c
 # Published Works
 
 ## [`venue-taxonomy`](https://www.github.com/openooh/venue-taxonomy)
-`venue-taxonomy` is a globally adopted standard, used in OpenRTB for PrDOOH, and elsewhere DOOH inventory models, that classifies the type of location a signage face is visible from. Versions 1.x of this standard will remain published in this dedicated repository. The broader `signage-properties` model now incorporates and builds on this standard, and all future updates to `venue-taxonomy` will be within `signage-properties` `venue` specification.
+`venue-taxonomy` is a globally adopted standard, used in OpenRTB for PrDOOH, and elsewhere in DOOH inventory models. `venue-taxonomy` provides a classification model for the type of location a `signage` face is visible from. Versions 1.x of this standard will remain published in this dedicated repository. The broader `signage-properties` model now incorporates and builds upon this standard, and all future updates to `venue-taxonomy` will be within `signage-properties` `venue` specification.
 
 ## [`signage-properties`](https://www.github.com/openooh/signage-properties) (incorporating `venue-taxonomy`)
 The `signage-properties` model defines a comprehensive set of taxonomies and field rules for the descriptive properties of signage inventory. The standard provides structured definitions of the `venue`, `medium`, `shape`, `asset`, `location`, `visibility`, operating `hours`, `dimensions`, `attachments`, `descriptors`, and `ids`.
